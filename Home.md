@@ -13,7 +13,7 @@ The essence of PUG (Pick Up Gameplay) is play a match that players can:
 6. Determine the winner by difference in rounds, or just end with tied scores. And also play Overtime if needed.
 7. Players can vote for next map in cycle to PUG start other game.
 
-### Requirements
+**Requirements**
 
 * [ReHLDS](https://github.com/dreamstalker/rehlds)
 * [ReGameDLL_CS](https://github.com/s1lentq/ReGameDLL_CS)
