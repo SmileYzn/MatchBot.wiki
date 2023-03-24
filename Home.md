@@ -1,4 +1,4 @@
-### CS Match BOT
+**CS Match BOT**
 
 This Metamod plugin (Match BOT) was created to automate and run Counter-Strike 1.6 or Condition-Zero matches.
 It was created with the idea that server admins would no longer be needed to control and organize online matches.
