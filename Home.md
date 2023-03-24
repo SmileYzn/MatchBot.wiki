@@ -1,6 +1,6 @@
-### Counter-Strike 1.6 Match BOT
+### CS Match BOT
 
-This Metamod plugin was created to automate and run Counter-Strike 1.6 matches.
+This Metamod plugin (Match BOT) was created to automate and run Counter-Strike 1.6 or Condition-Zero matches.
 It was created with the idea that server admins would no longer be needed to control and organize online matches.
 
 The essence of PUG (Pick Up Gameplay) is play a match that players can:
@@ -12,4 +12,11 @@ The essence of PUG (Pick Up Gameplay) is play a match that players can:
 5. Automatically change teams when an score is reached, and start other half of match.
 6. Determine the winner by difference in rounds, or just end with tied scores. And also play Overtime if needed.
 7. Players can vote for next map in cycle to PUG start other game.
+
+### Requirements
+
+* [ReHLDS](https://github.com/dreamstalker/rehlds)
+* [ReGameDLL_CS](https://github.com/s1lentq/ReGameDLL_CS)
+* [Metamod-r](https://github.com/theAsmodai/metamod-r)
+
 
