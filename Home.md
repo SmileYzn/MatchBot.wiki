@@ -18,5 +18,6 @@ The essence of PUG (Pick Up Gameplay) is play a match that players can:
 * [ReHLDS](https://github.com/dreamstalker/rehlds)
 * [ReGameDLL_CS](https://github.com/s1lentq/ReGameDLL_CS)
 * [Metamod-r](https://github.com/theAsmodai/metamod-r)
+* [libcurl](#)
 
 
